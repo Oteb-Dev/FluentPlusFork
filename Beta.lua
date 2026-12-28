@@ -683,7 +683,7 @@ local Themes = {
 		DialogInput = Color3.fromRGB(7, 0, 18),
 		DialogInputLine = Color3.fromRGB(60, 60, 60),
 		Text = Color3.fromRGB(255, 255, 255),
-		SubText = Color3.fromRGB(123, 144, 170),
+		SubText = Color3.fromRGB(170, 170, 170),
 		Hover = Color3.fromRGB(40, 40, 40),
 		HoverChange = 0.04
 	},
